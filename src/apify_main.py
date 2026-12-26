@@ -88,10 +88,13 @@ async def execute_actor_pipeline(
         budget_reached = False
         for rec in matched_records:
             charge_result = await actor_api.charge(event_name="store-enriched", count=1)
-            charged_count = getattr(charge_result, "charged_count", 1) if charge_result is not None else 1
+            charged_count = getattr(charge_result, "charged_count", None) if charge_result is not None else None
             limit_hit = bool(getattr(charge_result, "event_charge_limit_reached", False))
 
-            if charged_count and charged_count > 0:
+            # Before PPE monetization is toggled ON in Apify Console, Actor.charge returns
+            # charged_count=0 with event_charge_limit_reached=False. Always push data unless
+            # the user's spending limit blocked the charge (limit_hit and charged_count == 0).
+            if not (limit_hit and charged_count == 0):
                 await actor_api.push_data(rec.to_dict())
                 stats["charged_and_pushed"] += 1
 

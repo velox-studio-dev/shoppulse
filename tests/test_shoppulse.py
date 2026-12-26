@@ -281,3 +281,12 @@ def test_apify_pay_per_event_pipeline() -> None:
     assert len(fake_actor.pushed) == 2
     assert [row["domain"] for row in fake_actor.pushed] == ["live1.com", "live2.com"]
     assert stats["charged_and_pushed"] == 2
+
+    class UnmonetizedFakeActor(FakeActor):
+        async def charge(self, event_name: str, count: int = 1) -> FakeChargeResult:
+            return FakeChargeResult(charged_count=0, event_charge_limit_reached=False)
+
+    draft_actor = UnmonetizedFakeActor()
+    draft_stats = asyncio.run(execute_actor_pipeline(draft_actor, enrich_batch_fn=fake_enrich))
+    assert len(draft_actor.pushed) == 3
+    assert draft_stats["charged_and_pushed"] == 3
