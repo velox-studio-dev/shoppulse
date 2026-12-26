@@ -1,0 +1,68 @@
+{
+  "title": "ShopPulse — Real-Time Shopify Leads & Tech-Stack Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "domains": {
+      "title": "Target Store Domains / URLs",
+      "type": "array",
+      "description": "List of store domains or URLs to verify and enrich live (e.g. ['beardbrand.com', 'graza.co']). Optional if searchKeywords are provided.",
+      "editor": "stringList",
+      "prefill": [
+        "beardbrand.com",
+        "deathwishcoffee.com",
+        "graza.co",
+        "pipcorn.com"
+      ]
+    },
+    "searchKeywords": {
+      "title": "Niche Discovery Keywords",
+      "type": "array",
+      "description": "Discover live custom-domain Shopify stores matching niche keywords (e.g. ['specialty coffee', 'matcha', 'clean skincare']).",
+      "editor": "stringList",
+      "default": []
+    },
+    "maxDiscoveredPerKeyword": {
+      "title": "Max Discovered Stores per Keyword",
+      "type": "integer",
+      "description": "Maximum candidate domains to discover per keyword before live verification.",
+      "default": 25,
+      "minimum": 1,
+      "maximum": 500
+    },
+    "onlyShopify": {
+      "title": "Only Return Verified Shopify Stores",
+      "type": "boolean",
+      "description": "Filter output dataset to strictly verified Shopify storefronts.",
+      "default": false
+    },
+    "onlyWithEmails": {
+      "title": "Only Return Stores with Extracted Contact Emails",
+      "type": "boolean",
+      "description": "If enabled, stores without an extracted merchant email are excluded (and not charged).",
+      "default": false
+    },
+    "requiredApps": {
+      "title": "Required Apps or Ad Pixels (Must Have)",
+      "type": "array",
+      "description": "Only return stores running ALL listed apps/pixels (e.g. ['Meta Pixel']). Case-insensitive.",
+      "editor": "stringList",
+      "default": []
+    },
+    "excludedApps": {
+      "title": "Excluded Apps or Ad Pixels (Gap Finder)",
+      "type": "array",
+      "description": "Agency Gap Finder: exclude stores already using these apps (e.g. ['Klaviyo'] to find stores running ads WITHOUT Klaviyo).",
+      "editor": "stringList",
+      "default": []
+    },
+    "maxConcurrency": {
+      "title": "Max Async Concurrency",
+      "type": "integer",
+      "description": "Number of stores enriched in parallel (lightweight async HTTP — no proxy or browser required).",
+      "default": 15,
+      "minimum": 1,
+      "maximum": 50
+    }
+  }
+}

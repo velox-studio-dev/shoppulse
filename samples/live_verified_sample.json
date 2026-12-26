@@ -1,0 +1,756 @@
+[
+  {
+    "domain": "beardbrand.com",
+    "url": "https://www.beardbrand.com/",
+    "http_status": 200,
+    "is_live": true,
+    "is_shopify": true,
+    "platform": "shopify",
+    "myshopify_domain": "beardbrand.myshopify.com",
+    "brand_name": "Beardbrand",
+    "currency": "USD",
+    "country_hint": "US",
+    "theme_name": "Split v1.0.4.0.4 [kb repo alignment]",
+    "product_count_sampled": 65,
+    "min_price": 10.0,
+    "median_price": 35.5,
+    "max_price": 170.0,
+    "latest_product_updated_at": "2026-12-25",
+    "is_active_2026": true,
+    "top_categories": [
+      "Eau de Parfum",
+      "Beard Oil",
+      "Bundles",
+      "Sea Salt Spray",
+      "Deodorant"
+    ],
+    "sample_products": [
+      {
+        "title": "Bold Fortune Classic Beard Bundle",
+        "price": 119.85,
+        "product_type": "Bundles"
+      },
+      {
+        "title": "Old Money Classic Beard Bundle",
+        "price": 109.65,
+        "product_type": "Bundles"
+      },
+      {
+        "title": "Tree Ranger Classic Beard Bundle",
+        "price": 109.65,
+        "product_type": "Bundles"
+      }
+    ],
+    "installed_apps": [
+      "Klaviyo",
+      "ReCharge",
+      "Judge.me",
+      "Shop Pay"
+    ],
+    "ad_pixels": [
+      "Google Ads"
+    ],
+    "emails": [
+      "support@beardbrand.com"
+    ],
+    "primary_email": "support@beardbrand.com",
+    "email_mx_valid": true,
+    "email_provider": "Google Workspace",
+    "phones": [
+      "+17373734411"
+    ],
+    "social_links": {
+      "instagram": "https://www.instagram.com/beardbrand",
+      "tiktok": "https://www.tiktok.com/@beardbrand",
+      "facebook": "https://www.facebook.com/beardbrand",
+      "twitter_x": "https://x.com/beardbrand"
+    },
+    "opportunity_score": 65,
+    "pitch_angles": [
+      "Scaling ad-driven storefront with no dedicated CX helpdesk / live-chat widget (Gorgias/Zendesk/Tidio) detected.",
+      "No heatmap or first-party attribution pixel (Microsoft Clarity / Hotjar / Triple Whale / Elevar) detected."
+    ],
+    "enriched_at": "2026-12-25T20:21:53Z",
+    "error": ""
+  },
+  {
+    "domain": "deathwishcoffee.com",
+    "url": "https://www.deathwishcoffee.com/",
+    "http_status": 200,
+    "is_live": true,
+    "is_shopify": true,
+    "platform": "shopify",
+    "myshopify_domain": "deathwishcoffee.myshopify.com",
+    "brand_name": "Death Wish Coffee",
+    "currency": "USD",
+    "country_hint": "US",
+    "theme_name": "VD Sale+Retainer | deathwish-shopify-20\\/production",
+    "product_count_sampled": 146,
+    "min_price": 5.0,
+    "median_price": 35.0,
+    "max_price": 149.95,
+    "latest_product_updated_at": "2026-12-25",
+    "is_active_2026": true,
+    "top_categories": [
+      "Apparel",
+      "Coffee",
+      "Coffee Bundle",
+      "Accessories",
+      "Mugs"
+    ],
+    "sample_products": [
+      {
+        "title": "Snow Mercy Silipint Silicone Mug",
+        "price": 25.0,
+        "product_type": "Mugs"
+      },
+      {
+        "title": "Deck the Decals Sticker Pack",
+        "price": 5.0,
+        "product_type": "Accessories"
+      },
+      {
+        "title": "Dark Spirits Long Sleeve",
+        "price": 35.0,
+        "product_type": "Apparel"
+      }
+    ],
+    "installed_apps": [
+      "Klaviyo",
+      "Gorgias",
+      "Smile.io",
+      "Rebuy",
+      "Shop Pay"
+    ],
+    "ad_pixels": [
+      "Google Tag Manager",
+      "Google Ads"
+    ],
+    "emails": [
+      "hey@deathwishcoffee.com",
+      "deathwishcoffeecompany@gmail.com"
+    ],
+    "primary_email": "hey@deathwishcoffee.com",
+    "email_mx_valid": true,
+    "email_provider": "Custom MX",
+    "phones": [],
+    "social_links": {
+      "instagram": "https://www.instagram.com/deathwishcoffee",
+      "facebook": "https://www.facebook.com/deathwishcoffee",
+      "youtube": "https://www.youtube.com/channel/UC1uurJMded2rRJioe8yka7g",
+      "twitter_x": "https://x.com/deathwishcoffee"
+    },
+    "opportunity_score": 82,
+    "pitch_angles": [
+      "Active 146-SKU catalog with no on-site review/UGC widget (Judge.me/Loox/Yotpo/Okendo) detected on storefront \u2014 high-impact social proof CRO pitch.",
+      "Repeat-purchase / consumable catalog without a subscription engine (ReCharge/Skio/Loop) detected \u2014 recurring LTV & subscribe-and-save pitch.",
+      "No heatmap or first-party attribution pixel (Microsoft Clarity / Hotjar / Triple Whale / Elevar) detected."
+    ],
+    "enriched_at": "2026-12-25T20:21:53Z",
+    "error": ""
+  },
+  {
+    "domain": "allbirds.com",
+    "url": "https://www.allbirds.com/",
+    "http_status": 200,
+    "is_live": true,
+    "is_shopify": true,
+    "platform": "shopify",
+    "myshopify_domain": "weareallbirds.myshopify.com",
+    "brand_name": "Allbirds",
+    "currency": "USD",
+    "country_hint": "US",
+    "theme_name": "[DNAM Theme July 2026]",
+    "product_count_sampled": 250,
+    "min_price": 14.0,
+    "median_price": 88.0,
+    "max_price": 500.0,
+    "latest_product_updated_at": "2026-12-25",
+    "is_active_2026": true,
+    "top_categories": [
+      "Shoes",
+      "Apparel",
+      "Socks",
+      "Accessories",
+      "Gift Cards"
+    ],
+    "sample_products": [
+      {
+        "title": "Men's Cruiser Tweed - Dark Grey (Stormy Grey Sole)",
+        "price": 55.0,
+        "product_type": "Shoes"
+      },
+      {
+        "title": "Men's Tree Skipper - Jet Black (White Sole)",
+        "price": 105.0,
+        "product_type": "Shoes"
+      },
+      {
+        "title": "Women's Wool Cruiser Slip On - Shadow Blue (Natural White Sole)",
+        "price": 110.0,
+        "product_type": ""
+      }
+    ],
+    "installed_apps": [
+      "Attentive",
+      "Triple Whale",
+      "Shop Pay"
+    ],
+    "ad_pixels": [
+      "Google Tag Manager"
+    ],
+    "emails": [
+      "help@allbirds.com"
+    ],
+    "primary_email": "help@allbirds.com",
+    "email_mx_valid": true,
+    "email_provider": "Microsoft 365",
+    "phones": [],
+    "social_links": {
+      "instagram": "https://www.instagram.com/allbirds",
+      "tiktok": "https://www.tiktok.com/@weareallbirds",
+      "facebook": "https://www.facebook.com/weareallbirds",
+      "youtube": "https://www.youtube.com/channel/UCnGErLCau5qNJ0Xwe6uEyTw",
+      "twitter_x": "https://x.com/allbirds",
+      "pinterest": "https://www.pinterest.com/weareallbirds"
+    },
+    "opportunity_score": 74,
+    "pitch_angles": [
+      "Active 250-SKU catalog with no on-site review/UGC widget (Judge.me/Loox/Yotpo/Okendo) detected on storefront \u2014 high-impact social proof CRO pitch.",
+      "Higher-ticket catalog (median price USD88.00) with no Klarna/Afterpay/Affirm BNPL messaging detected."
+    ],
+    "enriched_at": "2026-12-25T20:21:53Z",
+    "error": ""
+  },
+  {
+    "domain": "colourpop.com",
+    "url": "https://colourpop.com/",
+    "http_status": 200,
+    "is_live": true,
+    "is_shopify": true,
+    "platform": "shopify",
+    "myshopify_domain": "colourpop-prd.myshopify.com",
+    "brand_name": "ColourPop",
+    "currency": "USD",
+    "country_hint": "US",
+    "theme_name": "Colourpop\\/Main",
+    "product_count_sampled": 250,
+    "min_price": 1.0,
+    "median_price": 14.0,
+    "max_price": 159.0,
+    "latest_product_updated_at": "2026-12-25",
+    "is_active_2026": true,
+    "top_categories": [
+      "Lippie Gloss",
+      "Hyper Shine Gloss Stick",
+      "Cloud Whip Blurring Lip Liner",
+      "Full Collection Set",
+      "Ultra Glossy Lip"
+    ],
+    "sample_products": [
+      {
+        "title": "New Years 2027 Mystery Box",
+        "price": 49.0,
+        "product_type": "Mystery Box"
+      },
+      {
+        "title": "Cry Baby",
+        "price": 8.0,
+        "product_type": "Cr\u00e8me Gel Liner"
+      },
+      {
+        "title": "Metal to the Max",
+        "price": 74.0,
+        "product_type": ""
+      }
+    ],
+    "installed_apps": [
+      "Klaviyo",
+      "Attentive",
+      "Gorgias",
+      "Yotpo",
+      "Okendo",
+      "Triple Whale",
+      "Microsoft Clarity",
+      "Shop Pay"
+    ],
+    "ad_pixels": [
+      "Google Tag Manager",
+      "Google Ads"
+    ],
+    "emails": [
+      "colourpop@colourpop.com"
+    ],
+    "primary_email": "colourpop@colourpop.com",
+    "email_mx_valid": true,
+    "email_provider": "Custom MX",
+    "phones": [],
+    "social_links": {
+      "instagram": "https://www.instagram.com/colourpopcosmetics",
+      "tiktok": "https://www.tiktok.com/@colourpopco",
+      "twitter_x": "https://x.com/colourpopco"
+    },
+    "opportunity_score": 50,
+    "pitch_angles": [
+      "Mature tech stack (8 apps detected) \u2014 pitch creative ad testing, landing-page speed/CRO sprints, or AOV bundle optimization."
+    ],
+    "enriched_at": "2026-12-25T20:21:53Z",
+    "error": ""
+  },
+  {
+    "domain": "blueland.com",
+    "url": "https://www.blueland.com/",
+    "http_status": 200,
+    "is_live": true,
+    "is_shopify": true,
+    "platform": "shopify",
+    "myshopify_domain": "bluelandhome.myshopify.com",
+    "brand_name": "Eco-Friendly Cleaning Products for Home",
+    "currency": "",
+    "country_hint": "",
+    "theme_name": "",
+    "product_count_sampled": 0,
+    "min_price": null,
+    "median_price": null,
+    "max_price": null,
+    "latest_product_updated_at": "",
+    "is_active_2026": true,
+    "top_categories": [],
+    "sample_products": [],
+    "installed_apps": [],
+    "ad_pixels": [
+      "Google Tag Manager"
+    ],
+    "emails": [
+      "help@blueland.com"
+    ],
+    "primary_email": "help@blueland.com",
+    "email_mx_valid": true,
+    "email_provider": "Google Workspace",
+    "phones": [],
+    "social_links": {
+      "instagram": "https://www.instagram.com/blueland",
+      "tiktok": "https://www.tiktok.com/@blueland",
+      "facebook": "https://www.facebook.com/blueland",
+      "youtube": "https://www.youtube.com/channel/UCVXZZT6E093tP7IiebaLyxw",
+      "linkedin": "https://www.linkedin.com/company/liveblueland"
+    },
+    "opportunity_score": 68,
+    "pitch_angles": [
+      "Repeat-purchase / consumable catalog without a subscription engine (ReCharge/Skio/Loop) detected \u2014 recurring LTV & subscribe-and-save pitch.",
+      "No heatmap or first-party attribution pixel (Microsoft Clarity / Hotjar / Triple Whale / Elevar) detected."
+    ],
+    "enriched_at": "2026-12-25T20:21:53Z",
+    "error": ""
+  },
+  {
+    "domain": "chubbies.com",
+    "url": "https://www.chubbiesshorts.com/",
+    "http_status": 200,
+    "is_live": true,
+    "is_shopify": true,
+    "platform": "shopify",
+    "myshopify_domain": "chubbies.myshopify.com",
+    "brand_name": "Chubbies Shorts",
+    "currency": "",
+    "country_hint": "",
+    "theme_name": "",
+    "product_count_sampled": 0,
+    "min_price": null,
+    "median_price": null,
+    "max_price": null,
+    "latest_product_updated_at": "",
+    "is_active_2026": true,
+    "top_categories": [],
+    "sample_products": [],
+    "installed_apps": [
+      "Shop Pay"
+    ],
+    "ad_pixels": [
+      "Google Tag Manager"
+    ],
+    "emails": [],
+    "primary_email": "",
+    "email_mx_valid": false,
+    "email_provider": "",
+    "phones": [],
+    "social_links": {
+      "instagram": "https://www.instagram.com/chubbies",
+      "tiktok": "https://www.tiktok.com/@chubbiesshorts",
+      "facebook": "https://www.facebook.com/chubbies",
+      "twitter_x": "https://x.com/chubbiesshorts"
+    },
+    "opportunity_score": 39,
+    "pitch_angles": [
+      "No heatmap or first-party attribution pixel (Microsoft Clarity / Hotjar / Triple Whale / Elevar) detected."
+    ],
+    "enriched_at": "2026-12-25T20:21:53Z",
+    "error": ""
+  },
+  {
+    "domain": "graza.co",
+    "url": "https://www.graza.co/",
+    "http_status": 200,
+    "is_live": true,
+    "is_shopify": true,
+    "platform": "shopify",
+    "myshopify_domain": "getgraza.myshopify.com",
+    "brand_name": "GRAZA",
+    "currency": "USD",
+    "country_hint": "US",
+    "theme_name": "baggy \u2013 production",
+    "product_count_sampled": 82,
+    "min_price": 5.99,
+    "median_price": 57.04,
+    "max_price": 288.0,
+    "latest_product_updated_at": "2026-12-25",
+    "is_active_2026": true,
+    "top_categories": [
+      "Extra Virgin Olive Oil",
+      "Refill Can",
+      "Kit",
+      "Official Graza Merch"
+    ],
+    "sample_products": [
+      {
+        "title": "Frizzle 3L Tin",
+        "price": 24.0,
+        "product_type": "Extra Virgin Olive Oil"
+      },
+      {
+        "title": "Graza Tote Bag",
+        "price": 25.0,
+        "product_type": "Official Graza Merch"
+      },
+      {
+        "title": "Hot 'n Sweet Olive Oil Potato Chips",
+        "price": 5.99,
+        "product_type": ""
+      }
+    ],
+    "installed_apps": [
+      "Klaviyo",
+      "Postscript",
+      "Okendo",
+      "Elevar",
+      "Shop Pay"
+    ],
+    "ad_pixels": [
+      "Google Tag Manager"
+    ],
+    "emails": [
+      "hello@graza.co"
+    ],
+    "primary_email": "hello@graza.co",
+    "email_mx_valid": true,
+    "email_provider": "Google Workspace",
+    "phones": [],
+    "social_links": {
+      "instagram": "https://www.instagram.com/getgraza",
+      "tiktok": "https://www.tiktok.com/@getgraza",
+      "facebook": "https://www.facebook.com/getgraza",
+      "twitter_x": "https://x.com/getgraza"
+    },
+    "opportunity_score": 62,
+    "pitch_angles": [
+      "Repeat-purchase / consumable catalog without a subscription engine (ReCharge/Skio/Loop) detected \u2014 recurring LTV & subscribe-and-save pitch."
+    ],
+    "enriched_at": "2026-12-25T20:21:53Z",
+    "error": ""
+  },
+  {
+    "domain": "chamberlaincoffee.com",
+    "url": "https://chamberlaincoffee.com/",
+    "http_status": 200,
+    "is_live": true,
+    "is_shopify": true,
+    "platform": "shopify",
+    "myshopify_domain": "chamberlaincoffee.myshopify.com",
+    "brand_name": "Chamberlain Coffee",
+    "currency": "",
+    "country_hint": "",
+    "theme_name": "",
+    "product_count_sampled": 0,
+    "min_price": null,
+    "median_price": null,
+    "max_price": null,
+    "latest_product_updated_at": "",
+    "is_active_2026": true,
+    "top_categories": [],
+    "sample_products": [],
+    "installed_apps": [
+      "Okendo"
+    ],
+    "ad_pixels": [
+      "Google Tag Manager"
+    ],
+    "emails": [
+      "hi@chamberlaincoffee.com",
+      "business@chamberlaincoffee.com"
+    ],
+    "primary_email": "hi@chamberlaincoffee.com",
+    "email_mx_valid": true,
+    "email_provider": "Google Workspace",
+    "phones": [],
+    "social_links": {
+      "instagram": "https://www.instagram.com/chamberlaincoffee",
+      "tiktok": "https://www.tiktok.com/@chamberlaincoffee",
+      "facebook": "https://www.facebook.com/chamberlaincoffee",
+      "twitter_x": "https://x.com/Chamberlaincof",
+      "pinterest": "https://www.pinterest.com/chamberlaincoffeepins"
+    },
+    "opportunity_score": 68,
+    "pitch_angles": [
+      "Repeat-purchase / consumable catalog without a subscription engine (ReCharge/Skio/Loop) detected \u2014 recurring LTV & subscribe-and-save pitch.",
+      "No heatmap or first-party attribution pixel (Microsoft Clarity / Hotjar / Triple Whale / Elevar) detected."
+    ],
+    "enriched_at": "2026-12-25T20:21:53Z",
+    "error": ""
+  },
+  {
+    "domain": "magicmind.com",
+    "url": "https://magicmind.com/",
+    "http_status": 200,
+    "is_live": true,
+    "is_shopify": true,
+    "platform": "shopify",
+    "myshopify_domain": "getmagicmind.myshopify.com",
+    "brand_name": "Magic Mind",
+    "currency": "USD",
+    "country_hint": "US",
+    "theme_name": "magicmind\\/main",
+    "product_count_sampled": 17,
+    "min_price": 19.75,
+    "median_price": 48.0,
+    "max_price": 535.5,
+    "latest_product_updated_at": "2026-12-25",
+    "is_active_2026": true,
+    "top_categories": [
+      "Keep"
+    ],
+    "sample_products": [
+      {
+        "title": "Magic Mind Free (90 Pack)",
+        "price": 535.5,
+        "product_type": ""
+      },
+      {
+        "title": "Magic Mind MAXX (90 Pack)",
+        "price": 535.5,
+        "product_type": ""
+      },
+      {
+        "title": "Magic Mind Original (90 Pack)",
+        "price": 535.5,
+        "product_type": ""
+      }
+    ],
+    "installed_apps": [
+      "Klaviyo",
+      "Skio",
+      "Judge.me",
+      "Rebuy",
+      "Shop Pay"
+    ],
+    "ad_pixels": [
+      "Google Tag Manager",
+      "Google Ads"
+    ],
+    "emails": [
+      "hello@magicmind.com",
+      "partnerships@magicmind.com",
+      "hello@magicmind.co"
+    ],
+    "primary_email": "hello@magicmind.com",
+    "email_mx_valid": true,
+    "email_provider": "Google Workspace",
+    "phones": [],
+    "social_links": {
+      "instagram": "https://www.instagram.com/magicmind",
+      "tiktok": "https://www.tiktok.com/@magicmind",
+      "facebook": "https://www.facebook.com/settings",
+      "twitter_x": "https://x.com/magicmind",
+      "linkedin": "https://www.linkedin.com/company/magic-mind-1"
+    },
+    "opportunity_score": 65,
+    "pitch_angles": [
+      "Scaling ad-driven storefront with no dedicated CX helpdesk / live-chat widget (Gorgias/Zendesk/Tidio) detected.",
+      "No heatmap or first-party attribution pixel (Microsoft Clarity / Hotjar / Triple Whale / Elevar) detected."
+    ],
+    "enriched_at": "2026-12-25T20:21:53Z",
+    "error": ""
+  },
+  {
+    "domain": "movementcoffee.com",
+    "url": "https://movementcoffee.com/",
+    "http_status": 200,
+    "is_live": true,
+    "is_shopify": true,
+    "platform": "shopify",
+    "myshopify_domain": "the-morning-movement-1174.myshopify.com",
+    "brand_name": "Movement Coffee",
+    "currency": "USD",
+    "country_hint": "US",
+    "theme_name": "MAIN + holiday pre-order Dec 11",
+    "product_count_sampled": 43,
+    "min_price": 13.0,
+    "median_price": 26.0,
+    "max_price": 500.0,
+    "latest_product_updated_at": "2026-12-25",
+    "is_active_2026": true,
+    "top_categories": [
+      "Bag",
+      "Merch",
+      "Subscription Only",
+      "Gear",
+      "RTD"
+    ],
+    "sample_products": [
+      {
+        "title": "Comet",
+        "price": 20.0,
+        "product_type": "Bag"
+      },
+      {
+        "title": "Elida Blend",
+        "price": 30.0,
+        "product_type": "Bag"
+      },
+      {
+        "title": "Washed Elida Geisha",
+        "price": 60.0,
+        "product_type": "Bag"
+      }
+    ],
+    "installed_apps": [
+      "Mailchimp",
+      "Shop Pay"
+    ],
+    "ad_pixels": [
+      "Google Ads"
+    ],
+    "emails": [
+      "hello@movementcoffee.com"
+    ],
+    "primary_email": "hello@movementcoffee.com",
+    "email_mx_valid": true,
+    "email_provider": "Google Workspace",
+    "phones": [],
+    "social_links": {
+      "instagram": "https://www.instagram.com/movementcoffeeroasters",
+      "tiktok": "https://www.tiktok.com/@movementcoffeeroasters",
+      "facebook": "https://www.facebook.com/movementcoffeeroasters",
+      "youtube": "https://www.youtube.com/@movementcoffeeroasters"
+    },
+    "opportunity_score": 91,
+    "pitch_angles": [
+      "Active 43-SKU catalog with no on-site review/UGC widget (Judge.me/Loox/Yotpo/Okendo) detected on storefront \u2014 high-impact social proof CRO pitch.",
+      "Repeat-purchase / consumable catalog without a subscription engine (ReCharge/Skio/Loop) detected \u2014 recurring LTV & subscribe-and-save pitch.",
+      "Scaling ad-driven storefront with no dedicated CX helpdesk / live-chat widget (Gorgias/Zendesk/Tidio) detected.",
+      "No heatmap or first-party attribution pixel (Microsoft Clarity / Hotjar / Triple Whale / Elevar) detected."
+    ],
+    "enriched_at": "2026-12-25T20:21:53Z",
+    "error": ""
+  },
+  {
+    "domain": "casecoffeeroasters.com",
+    "url": "https://www.casecoffeeroasters.com/",
+    "http_status": 200,
+    "is_live": true,
+    "is_shopify": true,
+    "platform": "shopify",
+    "myshopify_domain": "case-coffee-roasters.myshopify.com",
+    "brand_name": "Case Coffee Roasters",
+    "currency": "USD",
+    "country_hint": "US",
+    "theme_name": "District",
+    "product_count_sampled": 250,
+    "min_price": 14.0,
+    "median_price": 89.5,
+    "max_price": 4296.0,
+    "latest_product_updated_at": "2026-12-25",
+    "is_active_2026": true,
+    "top_categories": [],
+    "sample_products": [
+      {
+        "title": "Guatemala Hunapu",
+        "price": 22.0,
+        "product_type": ""
+      },
+      {
+        "title": "Honduras Lesbi Lorena",
+        "price": 22.0,
+        "product_type": ""
+      },
+      {
+        "title": "Ethiopia Nano Challa",
+        "price": 22.0,
+        "product_type": ""
+      }
+    ],
+    "installed_apps": [
+      "Mailchimp",
+      "ReCharge",
+      "Shop Pay"
+    ],
+    "ad_pixels": [
+      "Google Ads"
+    ],
+    "emails": [
+      "info@casecoffeeroasters.com",
+      "kati@casecoffeeroasters.com",
+      "tim@casecoffeeroasters.com"
+    ],
+    "primary_email": "info@casecoffeeroasters.com",
+    "email_mx_valid": true,
+    "email_provider": "Google Workspace",
+    "phones": [],
+    "social_links": {
+      "instagram": "https://www.instagram.com/case_coffee_roasters",
+      "facebook": "https://www.facebook.com/casecoffeeroasters",
+      "twitter_x": "https://x.com/casecoffee"
+    },
+    "opportunity_score": 89,
+    "pitch_angles": [
+      "Active 250-SKU catalog with no on-site review/UGC widget (Judge.me/Loox/Yotpo/Okendo) detected on storefront \u2014 high-impact social proof CRO pitch.",
+      "Higher-ticket catalog (median price USD89.50) with no Klarna/Afterpay/Affirm BNPL messaging detected.",
+      "Scaling ad-driven storefront with no dedicated CX helpdesk / live-chat widget (Gorgias/Zendesk/Tidio) detected.",
+      "No heatmap or first-party attribution pixel (Microsoft Clarity / Hotjar / Triple Whale / Elevar) detected."
+    ],
+    "enriched_at": "2026-12-25T20:21:55Z",
+    "error": ""
+  },
+  {
+    "domain": "pipcorn.com",
+    "url": "http://pipcorn.com/",
+    "http_status": 403,
+    "is_live": false,
+    "is_shopify": false,
+    "platform": "unknown",
+    "myshopify_domain": "",
+    "brand_name": "",
+    "currency": "",
+    "country_hint": "",
+    "theme_name": "",
+    "product_count_sampled": 0,
+    "min_price": null,
+    "median_price": null,
+    "max_price": null,
+    "latest_product_updated_at": "",
+    "is_active_2026": false,
+    "top_categories": [],
+    "sample_products": [],
+    "installed_apps": [],
+    "ad_pixels": [],
+    "emails": [],
+    "primary_email": "",
+    "email_mx_valid": false,
+    "email_provider": "",
+    "phones": [],
+    "social_links": {},
+    "opportunity_score": 0,
+    "pitch_angles": [],
+    "enriched_at": "2026-12-25T20:21:56Z",
+    "error": "http_403"
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "actorSpecification": 1,
+  "name": "shoppulse-shopify-leads-tech-stack",
+  "title": "ShopPulse — Real-Time Shopify Leads, 35+ Tech Stack & MX Emails",
+  "description": "Live-verified Shopify & D2C store discovery and enrichment. Extracts live SKU count & pricing, fingerprints 35+ apps & ad pixels (Klaviyo, Gorgias, ReCharge, Judge.me, Meta/TikTok Pixel), verifies merchant emails via live DNS MX lookup, and scores agency sales opportunities. Pay only for verified live stores.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "dockerfile": "../Dockerfile",
+  "input": "./input_schema.json",
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "title": "ShopPulse Enriched Store Leads",
+      "views": {
+        "overview": {
+          "title": "Agency Lead Overview",
+          "transformation": {
+            "fields": [
+              "domain",
+              "brand_name",
+              "is_shopify",
+              "product_count_sampled",
+              "median_price",
+              "currency",
+              "primary_email",
+              "email_mx_valid",
+              "email_provider",
+              "installed_apps",
+              "ad_pixels",
+              "opportunity_score",
+              "pitch_angles"
+            ]
+          },
+          "display": {
+            "component": "table",
+            "properties": {
+              "domain": { "label": "Domain", "format": "text" },
+              "brand_name": { "label": "Brand", "format": "text" },
+              "is_shopify": { "label": "Shopify", "format": "boolean" },
+              "product_count_sampled": { "label": "SKUs Sampled", "format": "number" },
+              "median_price": { "label": "Median Price", "format": "number" },
+              "currency": { "label": "Currency", "format": "text" },
+              "primary_email": { "label": "Verified Email", "format": "text" },
+              "email_mx_valid": { "label": "MX Valid", "format": "boolean" },
+              "email_provider": { "label": "Email Host", "format": "text" },
+              "installed_apps": { "label": "Installed Apps", "format": "array" },
+              "ad_pixels": { "label": "Ad Pixels", "format": "array" },
+              "opportunity_score": { "label": "Agency Score (0-100)", "format": "number" },
+              "pitch_angles": { "label": "Outreach Pitch Angles", "format": "array" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

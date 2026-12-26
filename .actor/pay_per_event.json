@@ -1,0 +1,9 @@
+{
+  "events": {
+    "store-enriched": {
+      "eventTitle": "Live Store Verified & Enriched",
+      "eventDescription": "Charged once per live, verified store pushed to the output dataset ($2.90 per 1,000 live stores). Dead, offline, or filtered-out domains cost $0.00.",
+      "eventPriceUsd": 0.0029
+    }
+  }
+}
