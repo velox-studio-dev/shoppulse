@@ -1,5 +1,8 @@
 # ShopPulse — Real-Time Async Shopify Leads, 38+ Tech-Stack & MX Email Engine
 
+[![Run on Apify](https://img.shields.io/badge/Run%20on-Apify-97d700?logo=apify&logoColor=white)](https://apify.com/velox_studio_dev/shoppulse)
+
+
 **Stop paying for stale e-commerce CSV dumps where 35% of stores closed last year and half the emails are `sentry.io` or `logo@2x.png`.**
 
 **ShopPulse** (by **Velox Studio**) is a blazing-fast, zero-browser async Python CLI and Apify Actor that discovers and enriches Shopify & D2C storefronts **live at query time**—extracting real-time SKU pricing, fingerprinting **38+ installed apps & ad pixels**, decoding Cloudflare-protected contact emails, verifying **live DNS MX records**, and generating ready-to-send **agency sales pitch angles**.
