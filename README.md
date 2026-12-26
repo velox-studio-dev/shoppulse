@@ -87,31 +87,26 @@ shoppulse enrich --input raw_domains.csv \
 
 ---
 
-## Open-Core Tiers (Community Free vs. Pro License)
+## v1.0 Open-Beta Launch Week (Free High-Throughput Access)
 
-| Feature | Community Free Tier (MIT) | **[ShopPulse Pro ($29 One-Time)](https://buy.polar.sh/polar_cl_pbb4NBr9q3eBLzJPmaSyj6Y2ThxAdHQnI76AB4It044)** |
+During our **v1.0 Launch Week**, both the **CLI (`250` domains/run, `100` discovered stores/query, `25x` concurrency)** and the **Hosted Apify Store Actor** are **100% free to run** while we gather community benchmarks and add requested app signatures!
+
+| Feature | v1.0 Free Launch Edition (MIT) | **ShopPulse Pro (Bulk Agency Tier)** |
 | :--- | :---: | :---: |
-| **Live Tech-Stack + MX Email Verification** | Included | **Included** |
-| **Agency `opportunity_score` & `pitch_angles`** | Included | **Included** |
-| **Domains Enriched per Run** | Up to **25** | **Unlimited (`100,000+` CSV)** |
-| **Live Keyword Discovery Limit** | Up to **15 / query** | **Up to `500` / query** |
-| **Max Async Concurrency** | `10x` | **`50x` High-Throughput** |
+| **Live Tech-Stack + MX Email Verification** | **Included** | **Included** |
+| **Agency `opportunity_score` & `pitch_angles`** | **Included** | **Included** |
+| **Domains Enriched per Run** | Up to **250 / run** | **Unlimited (`100,000+` CSV)** |
+| **Live Keyword Discovery Limit** | Up to **100 / query** | **Up to `500` / query** |
+| **Max Async Concurrency** | **`25x`** | **`50x` High-Throughput** |
 
-👉 **[Get Instant ShopPulse Pro License Key ($29 One-Time — No Subscription)](https://buy.polar.sh/polar_cl_pbb4NBr9q3eBLzJPmaSyj6Y2ThxAdHQnI76AB4It044)**
-
-Activate your Polar.sh Pro License Key (`SPPRO-...`) in one command:
-```bash
-shoppulse activate SPPRO-XXXX-XXXX-XXXX
-shoppulse status
-```
+*(Need `100,000+` bulk domain runs or custom agency signatures? Open a GitHub Issue or email `veloxstudio.dev@proton.me`.)*
 
 ---
 
-## Hosted Apify Store Actor Usage (Pay-Per-Event)
+## Hosted Apify Store Actor (Zero Local Setup)
 
-Prefer zero local setup, scheduled cloud runs, or direct Clay / Make / Zapier / n8n webhook integration? Run **ShopPulse** on Apify Store:
-- **Transparent Pay-Per-Event Pricing**: **`$0.0029` per live verified store (`$2.90 per 1,000`)**.
-- **Zero Waste Guarantee**: Dead domains, connection timeouts, HTTP 4xx/5xx errors, and stores filtered out by `onlyWithEmails` or `excludedApps` cost **`$0.00`**.
+Prefer zero local Python setup, scheduled cloud runs, or direct **Clay / Make / Zapier / n8n** integration?
+- Run **ShopPulse** directly on **Apify Store** (`velox_studio_dev/shoppulse-shopify-leads-tech-stack`) — **Free during v1.0 Launch Week!**
 
 ### Example Apify JSON Input
 ```json

@@ -16,15 +16,15 @@ import httpx
 
 # Live Polar.sh Organization UUID & Checkout Link (Velox Studio)
 DEFAULT_POLAR_ORG_ID = "e8372c1b-9cc0-4fbb-863f-988985d73aa5"
-POLAR_CHECKOUT_URL = "https://buy.polar.sh/polar_cl_pbb4NBr9q3eBLzJPmaSyj6Y2ThxAdHQnI76AB4It044"
+POLAR_CHECKOUT_URL = "https://github.com/velox-studio-dev/shoppulse#open-core-tiers"
 POLAR_VALIDATE_URL = "https://api.polar.sh/v1/customer-portal/license-keys/validate"
 
 FREE_TIER_LIMITS = {
     "tier": "free",
-    "max_domains_per_run": 25,
-    "max_discover_limit": 15,
-    "max_concurrency": 10,
-    "include_pitch_angles": True,  # Shown in CLI preview; bulk >25 export requires Pro
+    "max_domains_per_run": 250,
+    "max_discover_limit": 100,
+    "max_concurrency": 25,
+    "include_pitch_angles": True,
 }
 
 PRO_TIER_LIMITS = {

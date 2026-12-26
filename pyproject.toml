@@ -33,7 +33,6 @@ dependencies = [
 Homepage = "https://github.com/velox-studio-dev/shoppulse"
 Repository = "https://github.com/velox-studio-dev/shoppulse"
 Issues = "https://github.com/velox-studio-dev/shoppulse/issues"
-"ShopPulse Pro ($29 License)" = "https://buy.polar.sh/polar_cl_pbb4NBr9q3eBLzJPmaSyj6Y2ThxAdHQnI76AB4It044"
 
 [project.optional-dependencies]
 dev = ["pytest>=8.0.0"]

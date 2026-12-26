@@ -185,7 +185,7 @@ def test_license_free_vs_pro_gate(tmp_path: Path, monkeypatch: pytest.MonkeyPatc
 
     free_lic = get_current_license()
     assert not free_lic.is_pro
-    assert free_lic.max_domains_per_run == 25
+    assert free_lic.max_domains_per_run == 250
 
     monkeypatch.setenv("SHOPPULSE_ALLOW_TEST_KEYS", "1")
     valid_key = generate_offline_test_key("UNITTEST")
