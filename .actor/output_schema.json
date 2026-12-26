@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "ShopPulse Output",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Enriched Shopify stores",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}
