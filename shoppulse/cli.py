@@ -23,6 +23,7 @@ from .engine import (
     normalize_domain,
 )
 from .license import (
+    POLAR_CHECKOUT_URL,
     deactivate_license,
     get_current_license,
     validate_and_activate_key,
@@ -137,7 +138,8 @@ def cmd_enrich(
             f"[FREE TIER LIMIT] {len(clean_domains)} domains provided; Free Community Tier caps at "
             f"{lic.max_domains_per_run} domains per run.\n"
             f"  -> Enriching the first {lic.max_domains_per_run} domains now.\n"
-            f"  -> Unlock Unlimited Bulk CSV + 50x Concurrency ($29 Pro Key): shoppulse activate <KEY>",
+            f"  -> Get $29 Lifetime Pro Key: {POLAR_CHECKOUT_URL}\n"
+            f"  -> Activate instantly      : shoppulse activate <KEY>",
             err=True,
         )
         clean_domains = clean_domains[: lic.max_domains_per_run]
@@ -188,8 +190,8 @@ def cmd_discover(
     lic = get_current_license()
     if limit > lic.max_discover_limit:
         click.echo(
-            f"[FREE TIER LIMIT] Requested --limit {limit}; capping discovery at {lic.max_discover_limit} stores "
-            f"(Pro Tier unlocks up to 500 stores/keyword via `shoppulse activate <KEY>`).",
+            f"[FREE TIER LIMIT] Requested --limit {limit}; capping discovery at {lic.max_discover_limit} stores.\n"
+            f"  -> Unlock 500 stores/query ($29 Pro): {POLAR_CHECKOUT_URL}",
             err=True,
         )
         limit = lic.max_discover_limit
@@ -260,6 +262,8 @@ def cmd_status() -> None:
     click.echo(f"  Discovery Limit : {lic.max_discover_limit}")
     click.echo(f"  Max Concurrency : {lic.max_concurrency}x")
     click.echo(f"  Note            : {lic.message}")
+    if not lic.is_pro:
+        click.echo(f"  Upgrade ($29)   : {POLAR_CHECKOUT_URL}")
 
 
 if __name__ == "__main__":

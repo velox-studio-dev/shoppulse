@@ -89,7 +89,7 @@ shoppulse enrich --input raw_domains.csv \
 
 ## Open-Core Tiers (Community Free vs. Pro License)
 
-| Feature | Community Free Tier (MIT) | **ShopPulse Pro ($29 One-Time)** |
+| Feature | Community Free Tier (MIT) | **[ShopPulse Pro ($29 One-Time)](https://buy.polar.sh/polar_cl_pbb4NBr9q3eBLzJPmaSyj6Y2ThxAdHQnI76AB4It044)** |
 | :--- | :---: | :---: |
 | **Live Tech-Stack + MX Email Verification** | Included | **Included** |
 | **Agency `opportunity_score` & `pitch_angles`** | Included | **Included** |
@@ -97,9 +97,11 @@ shoppulse enrich --input raw_domains.csv \
 | **Live Keyword Discovery Limit** | Up to **15 / query** | **Up to `500` / query** |
 | **Max Async Concurrency** | `10x` | **`50x` High-Throughput** |
 
-Activate your Polar.sh Pro License Key in one command:
+👉 **[Get Instant ShopPulse Pro License Key ($29 One-Time — No Subscription)](https://buy.polar.sh/polar_cl_pbb4NBr9q3eBLzJPmaSyj6Y2ThxAdHQnI76AB4It044)**
+
+Activate your Polar.sh Pro License Key (`SPPRO-...`) in one command:
 ```bash
-shoppulse activate <YOUR_POLAR_LICENSE_KEY>
+shoppulse activate SPPRO-XXXX-XXXX-XXXX
 shoppulse status
 ```
 

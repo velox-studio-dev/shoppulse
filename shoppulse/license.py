@@ -14,8 +14,9 @@ import os
 from pathlib import Path
 import httpx
 
-# Replace with your live Polar.sh Organization UUID once created in Polar Dashboard -> Settings
-DEFAULT_POLAR_ORG_ID = "00000000-0000-4000-8000-76656c6f7831"
+# Live Polar.sh Organization UUID & Checkout Link (Velox Studio)
+DEFAULT_POLAR_ORG_ID = "e8372c1b-9cc0-4fbb-863f-988985d73aa5"
+POLAR_CHECKOUT_URL = "https://buy.polar.sh/polar_cl_pbb4NBr9q3eBLzJPmaSyj6Y2ThxAdHQnI76AB4It044"
 POLAR_VALIDATE_URL = "https://api.polar.sh/v1/customer-portal/license-keys/validate"
 
 FREE_TIER_LIMITS = {
